@@ -4,7 +4,7 @@
 
 [LinkedIn](https://www.linkedin.com/in/mohith-akash/) · [Email](mailto:mohithakash013@gmail.com) · Germany
 
-I build data pipelines, warehouses and LLM features. 3 live projects, 30M+ records processed, 9,000+ users.
+I build data pipelines, warehouses and LLM features. 3 live projects, 30M+ records processed, 9,000+ visitors.
 
 ## About me
 
@@ -22,7 +22,7 @@ Data pipeline over 30M+ geopolitical news events from GDELT, live since December
 - About 100K events ingested a day on an hourly schedule, dbt marts with 30+ tests built weekly
 - Two-mode AI chat: RAG over vector embeddings, plus SQL answers from tested query templates
 - Slowest stage rewritten from Pandas to Polars: 91 seconds down to 6
-- $0/month: MotherDuck + Dagster + GitHub Actions on free tiers
+- Free-tier infrastructure (MotherDuck, Dagster, GitHub Actions); the LLM calls cost a few dollars a month
 
 `Python` `Polars` `dbt` `MotherDuck` `Dagster` `Great Expectations`
 
