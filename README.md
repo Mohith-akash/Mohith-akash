@@ -19,10 +19,10 @@ Based in Berlin with a Chancenkarte (Opportunity Card). I can start right away p
 Data pipeline over 30M+ geopolitical news events from GDELT, live since December 2025.
 
 - 9,000+ unique visitors since launch, zero advertising
-- About 100K events ingested a day on an hourly schedule, dbt marts with 30+ tests built weekly
+- About 100K events a day, ingested in several scheduled runs, dbt marts with 30+ tests built weekly
 - Two-mode AI chat: RAG over vector embeddings, plus SQL answers from tested query templates
 - Slowest stage rewritten from Pandas to Polars: 91 seconds down to 6
-- Free-tier infrastructure (MotherDuck, Dagster, GitHub Actions); the LLM calls cost a few dollars a month
+- Free-tier infrastructure (MotherDuck, Dagster, Docker, Render); the LLM calls cost a few dollars a month
 
 `Python` `Polars` `dbt` `MotherDuck` `Dagster` `Great Expectations`
 
