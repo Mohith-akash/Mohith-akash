@@ -14,7 +14,7 @@ Based in Berlin with a Chancenkarte (Opportunity Card). I can start right away p
 
 ## Projects
 
-### [Global News Intelligence Platform](https://global-news-intelligence-app.onrender.com/) · [live demo](https://global-news-intelligence-app.onrender.com/)
+### [Global News Intelligence Platform](https://leossii-global-news-intelligence.static.hf.space/) · [live demo](https://leossii-global-news-intelligence.static.hf.space/)
 
 Data pipeline over 30M+ geopolitical news events from GDELT, live since December 2025.
 
